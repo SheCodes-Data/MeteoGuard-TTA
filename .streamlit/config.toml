@@ -1,0 +1,22 @@
+# Thème clair de MeteoGuard TTA.
+# Les couleurs reprennent la palette de src/ui/style.py (TOML ne peut pas
+# importer le module Python, cette copie est volontairement la seule autre
+# occurrence des couleurs dans le projet).
+
+[theme]
+base = "light"
+primaryColor = "#23354D"
+backgroundColor = "#F8F9FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#02122F"
+font = "sans serif"
+baseRadius = "10px"
+
+[server]
+# Limite de téléversement (Mo) : marge au-dessus des 5 Mo acceptés pour une photo.
+maxUploadSize = 6
+# Sert les fichiers statiques du dossier static/ (Leaflet hors ligne).
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

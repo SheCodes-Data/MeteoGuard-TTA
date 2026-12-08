@@ -1,0 +1,32 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Secrets et données générées
+data/processed/
+data/uploads/
+*.db
+data/ranking_cache.csv
+data/graph.pkl
+data/graph.pkl.json
+data/road_risk_scores.json
+data/osmnx_cache/
+
+# Divers
+*.log
+.DS_Store
+Thumbs.db
+
+# Modèles ML sérialisés
+*.joblib

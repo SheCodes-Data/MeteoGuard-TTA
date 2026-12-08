@@ -1,0 +1,26 @@
+MeteoGuard TTA — contrôle de jointure Géoinformation
+========================================================================
+Table : C:\Users\hp\.config\freebuff-desktop\local-projects\da90dd10-f7b0-419f-9dc8-441859d975c8\meteoguard\data\gis\troncons_risque_jointure.csv
+Points sensibles : C:\Users\hp\.config\freebuff-desktop\local-projects\da90dd10-f7b0-419f-9dc8-441859d975c8\meteoguard\data\gis\points_sensibles_routes.geojson
+Utilisable : oui
+------------------------------------------------------------------------
+Arêtes du graphe : 44213
+Lignes de la table : 44213
+Clés valides de la table : 44213
+Clés invalides : 0
+Arêtes du graphe absentes de la table : 0
+Clés de la table absentes du graphe : 0
+Niveaux de susceptibilité inconnus : 0
+Fréquences Sentinel-1 hors plage 0-4 : 0
+Longueurs incohérentes (> 10 %) : 0
+Points sensibles : 377 (absents du graphe : 0, invalides : 0)
+Valeurs manquantes par colonne obligatoire :
+  - u : 0
+  - v : 0
+  - key : 0
+  - longueur_m : 0
+  - susc_sig_niveau : 0
+  - s1_freq_max : 0
+  - point_sensible : 0
+========================================================================
+Code de retour : 0 (anomalies mineures éventuelles)

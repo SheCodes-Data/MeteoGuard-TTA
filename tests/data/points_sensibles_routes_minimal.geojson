@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "name": "points_sensibles_routes_minimal",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.5079072,
+            35.8481081
+          ],
+          [
+            -5.5100699,
+            35.8537237
+          ]
+        ]
+      },
+      "properties": {
+        "u": 2065524965,
+        "v": 2513143311,
+        "key": 0,
+        "name": "",
+        "ref": "",
+        "highway": "unclassified",
+        "longueur_m": 844.6,
+        "susc_sig_niveau": "Élevé",
+        "dist_oued_m": 16.5,
+        "croise_oued": true,
+        "s1_freq_max": 0,
+        "s1_inonde": false,
+        "point_sensible": true,
+        "motif_risque": "Croisement oued (<=25m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.5100699,
+            35.8537237
+          ],
+          [
+            -5.5079072,
+            35.8481081
+          ]
+        ]
+      },
+      "properties": {
+        "u": 2513143311,
+        "v": 2065524965,
+        "key": 0,
+        "name": "",
+        "ref": "",
+        "highway": "unclassified",
+        "longueur_m": 844.6,
+        "susc_sig_niveau": "Élevé",
+        "dist_oued_m": 16.5,
+        "croise_oued": true,
+        "s1_freq_max": 0,
+        "s1_inonde": false,
+        "point_sensible": true,
+        "motif_risque": "Croisement oued (<=25m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.5582921,
+            35.8408603
+          ],
+          [
+            -5.5610151,
+            35.8419138
+          ]
+        ]
+      },
+      "properties": {
+        "u": 492176958,
+        "v": 12736530431,
+        "key": 0,
+        "name": "",
+        "ref": "RN16",
+        "highway": "primary",
+        "longueur_m": 272.0,
+        "susc_sig_niveau": "Très élevé",
+        "dist_oued_m": 0.0,
+        "croise_oued": true,
+        "s1_freq_max": 0,
+        "s1_inonde": false,
+        "point_sensible": true,
+        "motif_risque": "Croisement oued (<=25m) + Susceptibilité Très élevée"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.5264007,
+            35.6401506
+          ],
+          [
+            -5.5008215,
+            35.6329601
+          ]
+        ]
+      },
+      "properties": {
+        "u": 6869694855,
+        "v": 6869694889,
+        "key": 0,
+        "name": "",
+        "ref": "",
+        "highway": "unclassified",
+        "longueur_m": 2632.3,
+        "susc_sig_niveau": "Très élevé",
+        "dist_oued_m": 0.0,
+        "croise_oued": true,
+        "s1_freq_max": 0,
+        "s1_inonde": false,
+        "point_sensible": true,
+        "motif_risque": "Croisement oued (<=25m) + Susceptibilité Très élevée"
+      }
+    }
+  ]
+}

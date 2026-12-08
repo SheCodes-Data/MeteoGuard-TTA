@@ -1,0 +1,146 @@
+﻿u,v,key,name,ref,highway,longueur_m,susc_sig_niveau,dist_oued_m,croise_oued,s1_freq_max,s1_inonde,point_sensible,motif_risque
+2065524965,2513143311,0,,,unclassified,844.6,Élevé,16.5,True,0,False,True,Croisement oued (<=25m)
+2513143311,2065524965,0,,,unclassified,844.6,Élevé,16.5,True,0,False,True,Croisement oued (<=25m)
+492176958,12736530431,0,,RN16,primary,272.0,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6869694855,6869694889,0,,,unclassified,2632.3,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1495194318,1017289170,0,,RR401,secondary,694.3,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+2581711170,2581712246,0,,,residential,78.2,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+2581711782,4614445798,1,,,residential,490.4,Très élevé,14.9,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1512449354,1512449408,0,,,residential,141.4,Très élevé,14.8,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1602696806,1602696816,0,,,unclassified,178.8,Très élevé,8.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+681869940,10087486324,0,Rue Ceuta سبتة الشارع,,residential,47.5,Très élevé,16.7,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+4102095038,6915201517,0,,,unclassified,1106.7,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+3785953472,6870912860,0,,,unclassified,3199.1,Très élevé,10.6,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+3030467639,9717212369,0,,,residential,65.0,Très élevé,17.5,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6386925541,2821396305,0,Avenue Abdellah Al Fakhar,RN16,primary,201.3,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6859155128,6859155043,0,,,unclassified,1192.0,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6847561869,6830807891,0,,RN16,trunk,1858.7,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6811920746,6811908359,0,,,residential,248.0,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+681869470,681869940,0,,,unclassified,153.0,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+2693400829,1014649155,0,Boulevard Hassan II شارع الحسن الثاني,RN16,trunk,78.8,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+11369444123,6802860234,0,,,unclassified,465.9,Très élevé,9.5,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+681869470,7921640828,0,,,unclassified,2983.6,Très élevé,4.3,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6493363446,681869940,0,,,unclassified,1055.8,Très élevé,8.6,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1602696816,1602696806,1,,,unclassified,147.8,Très élevé,8.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6840977717,2813207343,0,,,residential,260.8,Très élevé,15.7,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+9350201703,320332717,0,Frontera de Ceuta,N-362,trunk,3568.7,Très élevé,18.4,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1241146730,1584842792,0,,RN2,trunk,1181.0,Très élevé,0.0,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+6802903985,2065525165,0,,,unclassified,432.6,Très élevé,11.2,True,0,False,True,Croisement oued (<=25m) + Susceptibilité Très élevée
+1856524776,11082740648,0,,,residential,55.0,Très élevé,24.1,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1083942623,1083942153,0,,,unclassified,2571.5,Très élevé,5.7,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+11082740648,1856524932,0,,,residential,101.0,Très élevé,23.6,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1083942153,1671385932,0,,,unclassified,635.0,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+11082830514,12724654879,0,,,primary,547.0,Très élevé,0.0,True,2,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1856524932,11082740648,0,,,residential,101.0,Très élevé,23.6,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+12260323286,11274342104,0,,,primary,540.3,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1602696358,6807852425,0,,,unclassified,1583.5,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1083942153,2295683421,0,,,unclassified,1692.1,Très élevé,14.6,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+11082740647,11082740648,0,,,residential,63.0,Très élevé,24.1,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1083942153,1083942623,0,,,unclassified,2571.5,Très élevé,5.7,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+6906735233,6867659660,0,,,unclassified,1049.8,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+6867659660,6906735233,0,,,unclassified,1049.8,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+6807852425,1602696358,0,,,unclassified,1583.5,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+2295683421,1083942153,0,,,unclassified,1692.1,Très élevé,14.6,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+11082740648,11082740647,0,,,residential,63.0,Très élevé,24.1,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+11082740648,1856524776,0,,,residential,55.0,Très élevé,24.1,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+1671385932,1083942153,0,,,unclassified,635.0,Très élevé,0.0,True,1,True,True,Sentinel-1 historique + Croisement oued (<=25m) + Susceptibilité Très élevée
+6819984749,1867980305,0,,,residential,4.4,Très élevé,1213.2,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6894158581,6894216762,0,,,living_street,75.1,Très élevé,212.6,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6819984734,2701878885,0,,,residential,13.2,Très élevé,1211.9,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6819984734,1867980305,0,,,residential,7.1,Très élevé,1213.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+2968214672,2968214859,0,,,residential,50.5,Très élevé,1854.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+1954845575,1558652600,0,,RN16,trunk,460.8,Très élevé,1368.7,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+4141326649,4141317568,0,,,residential,200.6,Très élevé,1556.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+10905958611,3030467648,0,شارع ساحل العاج,,residential,98.7,Très élevé,833.0,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+1558966597,6933835918,0,Avenue 9 Avril شارع 9 أبريل,,trunk_link,73.2,Très élevé,96.7,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+1867980305,6819984736,0,,,residential,28.3,Très élevé,1213.2,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6828139329,6828139330,0,,,residential,43.2,Très élevé,1881.0,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+2701878860,2701878820,0,,,primary,31.9,Très élevé,950.0,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6802852566,1856524677,0,,,residential,213.8,Très élevé,340.7,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+5531072237,5531072235,0,Avenue Bni Hdifa,,residential,24.7,Très élevé,135.9,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+11274342123,11274342104,0,,,unclassified,816.0,Très élevé,32.1,False,2,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6820032404,2701878885,0,,,primary,118.7,Très élevé,1095.4,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6805735835,6806068993,0,Rue Zarkae,,tertiary,137.1,Très élevé,65.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6806074485,6805826862,0,,,residential,117.3,Très élevé,294.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+10905958608,1856524773,0,شارع ساحل العاج,,residential,65.0,Très élevé,737.8,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+2701878820,12617836454,1,,,residential,232.2,Très élevé,763.8,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+2701879027,6819930222,0,,,residential,33.2,Très élevé,966.0,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+14092728982,11498819965,0,,,residential,19.3,Très élevé,1791.9,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+6801990172,6801990176,0,,,residential,208.4,Très élevé,1023.0,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+1856524773,3030467648,0,شارع ساحل العاج,,residential,31.4,Très élevé,801.8,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+11082830514,11082830508,0,,,primary,28.5,Très élevé,55.1,False,1,True,True,Sentinel-1 historique + Susceptibilité Très élevée
+2210117905,3041533207,0,,,unclassified,2822.3,Faible,7451.2,False,0,False,False,
+6785998818,6785998835,0,,,unclassified,1541.1,Faible,4730.0,False,0,False,False,
+6868818539,659994335,0,,RN16,trunk,1293.0,Faible,3802.3,False,0,False,False,
+1483484730,6847672681,0,,,unclassified,54.2,Faible,4841.0,False,0,False,False,
+8451350532,8451350554,0,,,residential,95.3,Faible,2923.9,False,0,False,False,
+8451350554,8451350532,0,,,residential,95.3,Faible,2923.9,False,0,False,False,
+2129322249,2129320093,0,,,unclassified,750.9,Faible,3424.0,False,0,False,False,
+9557947616,9557947668,0,,,unclassified,724.2,Faible,4304.0,False,0,False,False,
+6784873913,2563676308,0,,,unclassified,6367.5,Faible,6649.5,False,0,False,False,
+8451350588,8451350560,0,,,residential,268.3,Faible,2840.4,False,0,False,False,
+1078985605,492178780,0,,RP4703,tertiary,795.7,Faible,3768.4,False,0,False,False,
+6912147593,6909403275,0,,,residential,435.5,Faible,4364.5,False,0,False,False,
+9557947616,6859154732,0,,,unclassified,544.0,Faible,4591.3,False,0,False,False,
+6810393038,3964606394,0,,RP4703,tertiary,6.0,Faible,3279.7,False,0,False,False,
+6898503607,2682404147,0,,,residential,341.7,Faible,4578.6,False,0,False,False,
+2877842752,2877845442,0,,,unclassified,457.6,Moyen,3223.3,False,0,False,False,
+6847756540,6847539532,0,,,residential,7.6,Moyen,3994.6,False,0,False,False,
+6795147565,6795190400,0,,,residential,252.8,Moyen,1424.3,False,0,False,False,
+4001277250,6795190400,0,,,residential,1069.0,Moyen,1501.4,False,0,False,False,
+4621420650,6898456353,0,,,residential,1919.7,Moyen,2539.5,False,0,False,False,
+1259599881,1259600264,0,,,residential,52.7,Moyen,4021.9,False,0,False,False,
+1495194497,1495194536,0,,RR401,secondary,94.7,Moyen,3454.9,False,0,False,False,
+3785953355,6810359030,0,,,residential,265.8,Moyen,1527.0,False,0,False,False,
+6496600293,3969037571,0,,,residential,75.1,Moyen,3045.5,False,0,False,False,
+8451343992,8451346480,0,,,residential,60.6,Moyen,2289.7,False,0,False,False,
+1259600342,1259599599,0,,,residential,193.8,Moyen,4104.0,False,0,False,False,
+6871187983,6871187984,0,,,residential,20.0,Moyen,3263.5,False,0,False,False,
+10596949933,1495194497,0,,,residential,346.6,Moyen,3527.5,False,0,False,False,
+6870341000,6870340982,0,,,unclassified,243.2,Moyen,2431.6,False,0,False,False,
+6847519483,6847539541,0,,,residential,20.1,Moyen,3989.4,False,0,False,False,
+6738728213,6935791106,0,,,residential,67.2,Hors zone,1678.0,False,0,False,False,
+5201789267,9352899712,0,Carretera del Embalse,,tertiary,72.2,Hors zone,2397.2,False,0,False,False,
+9326720325,9326720329,0,,,residential,46.2,Hors zone,4732.9,False,0,False,False,
+6863487364,389795927,0,,,residential,45.8,Hors zone,9316.7,False,0,False,False,
+1078624749,1078624741,0,Calle Playa,,residential,15.5,Hors zone,2365.8,False,0,False,False,
+6863487407,6863487403,0,,,residential,120.7,Hors zone,9090.3,False,0,False,False,
+6795070196,6738720166,0,,,residential,44.3,Hors zone,1501.6,False,0,False,False,
+321436609,8863496300,0,Avenida Reyes Católicos,,secondary,311.0,Hors zone,1378.8,False,0,False,False,
+6878207650,6489489218,0,,,residential,9.5,Hors zone,5317.6,False,0,False,False,
+323062403,6774520233,0,,,unclassified,85.7,Hors zone,2914.3,False,0,False,False,
+1786899187,6863487467,0,La Rocade Méditerranéenne الطريق الساحلية المتوسطية,RN16,primary,1534.8,Hors zone,9247.4,False,0,False,False,
+9355143785,1279253130,0,Calle Loma Margarita,,unclassified,294.3,Hors zone,1580.6,False,0,False,False,
+9352162161,9350723790,0,Subida a la Tortuga,,unclassified,457.4,Hors zone,2041.9,False,0,False,False,
+1885003193,1078624747,0,,N-354,trunk,11.2,Hors zone,2847.4,False,0,False,False,
+3914675747,4182016918,0,Calle Gral Serrano Orive,,residential,37.7,Hors zone,3661.6,False,0,False,False,
+13702734284,1205563102,0,,,tertiary,23.8,Élevé,1497.7,False,0,False,False,
+6847502473,3030468071,0,,,residential,24.7,Élevé,2977.0,False,0,False,False,
+6786390193,6786346815,0,,,unclassified,448.4,Élevé,2090.8,False,0,False,False,
+6847729220,6847686390,0,,,residential,64.2,Élevé,3637.1,False,0,False,False,
+6848386003,5535652318,0,,,residential,41.1,Élevé,3781.1,False,0,False,False,
+6045357833,1645166143,0,Avenue Annaser,,tertiary,131.0,Élevé,3998.0,False,0,False,False,
+3030467638,5368385979,0,,,residential,95.1,Élevé,2865.4,False,0,False,False,
+6802999387,6802999416,0,,,residential,336.6,Élevé,3391.1,False,0,False,False,
+6848010786,6847980779,0,,,residential,209.4,Élevé,3938.8,False,0,False,False,
+6810359014,2129320035,0,,,residential,390.3,Élevé,1113.2,False,0,False,False,
+6935930696,5566612397,0,,,residential,63.8,Élevé,2323.4,False,0,False,False,
+5605222904,2968214655,0,,,residential,20.6,Élevé,2360.8,False,0,False,False,
+5602923926,5602923925,0,,,residential,32.6,Élevé,4182.5,False,0,False,False,
+6850943414,2968214760,0,,,residential,29.1,Élevé,3257.3,False,0,False,False,
+1596511509,1872002019,0,,,residential,9.3,Élevé,1022.0,False,0,False,False,
+5535379194,5576417327,0,,,living_street,17.6,Très élevé,1773.4,False,0,False,False,
+6812218643,6806271368,0,,,residential,162.6,Très élevé,495.5,False,0,False,False,
+1085631294,6935793009,0,Boulevard Azrou,,residential,76.4,Très élevé,207.5,False,0,False,False,
+1497563847,12875047677,0,Avenue Meknès شارع مكناس,,residential,10.1,Très élevé,833.6,False,0,False,False,
+5368385958,6978415544,0,,,residential,210.6,Très élevé,833.4,False,0,False,False,
+13737284905,6820545652,0,,,residential,61.6,Très élevé,1261.2,False,0,False,False,
+1639473186,3033184629,0,,,residential,74.4,Très élevé,230.1,False,0,False,False,
+13296471687,6827987925,0,,,residential,160.0,Très élevé,1621.3,False,0,False,False,
+5534075612,5534075617,0,Rue Zaytoune,,residential,48.9,Très élevé,662.8,False,0,False,False,
+5609802276,5608229027,0,,,residential,10.4,Très élevé,1371.7,False,0,False,False,
+1085631720,1085631406,0,Avenue Ksar El Kabir,,tertiary,41.9,Très élevé,875.9,False,0,False,False,
+6812408537,1534873467,0,Avenue Casablanca شارع الدار البيضاء,,tertiary,48.6,Très élevé,598.3,False,0,False,False,
+3033187276,3033187318,0,,,residential,88.6,Très élevé,182.1,False,0,False,False,
+6851194618,5537535312,0,Ruelle 1,,living_street,103.0,Très élevé,346.5,False,0,False,False,
+1951356972,6841309011,0,,,residential,47.4,Très élevé,241.5,False,0,False,False,

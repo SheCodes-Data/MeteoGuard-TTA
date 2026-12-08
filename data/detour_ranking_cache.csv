@@ -1,0 +1,63 @@
+# signature: 11dc8e356c94c8102a2e8873b2f3aa1a3dd35335
+# MeteoGuard TTA — cache classement
+u,v,key,nom,troncon,allongement_total,trajets_allonges,allongement_max
+1078942295,1078942034,0,RN16,Voie rapide (près de Ksar Sghir),45.1,23,4.5
+1078942034,4001932238,0,RN16,Voie rapide (près de Ksar Sghir) — 2,45.1,23,4.5
+1671386207,1671386172,0,Avenue 9 Avril,Voie rapide (près de Tétouan),37.8,15,3.3
+6899183637,6899183642,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 2,33.8,15,3.0
+6899183642,5425762339,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 3,33.8,15,3.0
+5425762339,5425761880,1,Avenue 9 Avril,Voie rapide (près de Tétouan) — 4,33.8,15,3.0
+5425761880,6566787656,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 5,33.8,15,3.0
+1671386172,5425762333,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 6,21.9,15,1.8
+5425762333,5425761910,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 7,21.9,15,1.8
+5425761910,6899183637,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 8,21.9,15,1.8
+1596472453,1558966608,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 9,17.7,15,1.4
+5592858799,1951356985,0,Avenue des Far,Route principale (près de Tétouan),16.9,17,1.2
+1951356985,1093693706,0,,Route principale (près de Tétouan) — 2,16.9,17,1.2
+6566787432,1596472453,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 10,16.6,15,1.3
+5597161175,6935670979,0,Avenue des Far,Route principale (près de Zaitoune),15.5,15,1.1
+6935670979,6935617416,0,Avenue des Far,Route principale (près de Zaitoune) — 2,15.5,15,1.1
+10305012554,4617078653,0,RN16,Voie rapide (près de Fnideq),14.1,19,1.5
+4617078653,4614409257,0,RN16,Voie rapide (près de Fnideq) — 2,14.1,19,1.5
+1951356983,1093693575,0,,Route principale (près de Tétouan) — 3,13.9,17,1.3
+6935617416,1093693761,0,Avenue des Far,Route principale (près de Zaitoune) — 3,13.5,15,0.9
+1093693761,1093693645,0,,Route principale (près de Zaitoune) — 4,13.5,15,0.9
+5605612945,1758732152,0,Avenue des Far,Route principale (près de Zaitoune) — 5,13.5,15,0.9
+1758732152,1638508937,0,,Route principale (près de Zaitoune) — 6,13.5,15,0.9
+5593396448,2135063503,0,Avenue des Far,Route principale (près de Zaitoune) — 7,10.7,17,0.7
+4614409257,3033187256,0,RN16,Voie rapide (près de Fnideq) — 3,9.7,19,0.7
+2135063503,4769765021,0,Avenue des Far,Route principale (près de Tétouan) — 4,9.2,17,0.6
+4769765021,1534875824,0,Avenue des Far,Route principale (près de Tétouan) — 5,9.2,17,0.6
+1638510747,1093693513,0,,Route principale (près de Zaitoune) — 8,7.7,17,0.5
+1093693513,1205562964,0,Avenue des Far,Route principale (près de Zaitoune) — 9,7.7,17,0.5
+1497368753,658746416,0,Rue Sidi Al Mandri,Route secondaire (près de Tétouan),7.6,19,0.4
+658746416,658745898,0,Rue Sidi Al Mandri,Route secondaire (près de Tétouan) — 2,7.6,19,0.4
+1014850796,2579518743,0,Boulevard de Far,Voie rapide (près de Zaitoune),7.5,15,0.8
+2579518743,1512449198,0,Boulevard de Far,Voie rapide (près de Zaitoune) — 2,7.5,15,0.8
+1671386193,1014850822,0,,Route principale (près de Zaitoune) — 10,7.5,15,0.5
+1671386039,1858010039,0,Avenue des Far,Route principale (près de Zaitoune) — 11,6.2,17,0.4
+1512449198,1671386193,0,Boulevard de Far,Voie rapide (près de Zaitoune) — 3,5.7,15,0.5
+11069028147,658746275,0,Rue Sidi Al Mandri,Route secondaire (près de Tétouan) — 3,5.6,14,0.4
+658746275,1202839635,0,Rue Sidi Al Mandri,Route secondaire (près de Tétouan) — 4,4.8,12,0.4
+1202839635,1497368753,0,Rue Sidi Al Mandri,Route secondaire (près de Tétouan) — 5,4.8,12,0.4
+1534875824,1534875768,0,Avenue des Far,Route principale (près de Tétouan) — 6,4.7,17,0.3
+389783923,6812523850,0,Avenue Al Massira Al Khadra,Route principale (près de Tétouan) — 7,4.5,18,0.3
+6812523850,4075638417,0,Avenue Al Massira Al Khadra,Route principale (près de Tétouan) — 8,4.5,18,0.3
+1093693645,1093693838,0,,Route principale (près de Zaitoune) — 12,4.5,15,0.3
+1093693838,5605612944,0,Avenue des Far,Route principale (près de Zaitoune) — 13,4.5,15,0.3
+6900317780,1857980633,0,Avenue Al Massira Al Khadra,Route principale (près de Tétouan) — 9,4.4,18,0.3
+1857980633,389783923,0,Avenue Al Massira Al Khadra,Route principale (près de Tétouan) — 10,4.4,18,0.3
+3033187256,3033187495,0,RN16,Voie rapide (près de Fnideq) — 4,3.6,8,0.5
+1534875768,5592858802,0,Avenue des Far,Route principale (près de Tétouan) — 11,3.2,17,0.2
+1205562964,1671386039,0,Avenue des Far,Route principale (près de Zaitoune) — 14,1.7,17,0.1
+1858010039,5593396448,0,Avenue des Far,Route principale (près de Zaitoune) — 15,1.7,17,0.1
+5592858802,5592858799,0,Avenue des Far,Route principale (près de Tétouan) — 12,1.7,17,0.1
+1093693706,1951356983,0,,Route principale (près de Tétouan) — 13,1.7,17,0.1
+1014850822,1671386144,0,,Route principale (près de Zaitoune) — 16,1.5,15,0.1
+1671386144,5597161173,0,,Route principale (près de Zaitoune) — 17,1.5,15,0.1
+5597161173,5597161175,0,Avenue des Far,Route principale (près de Zaitoune) — 18,1.5,15,0.1
+5605612944,5605612945,0,Avenue des Far,Route principale (près de Zaitoune) — 19,1.5,15,0.1
+1638508937,1638510747,0,,Route principale (près de Zaitoune) — 20,1.5,15,0.1
+6566787656,1872002319,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 11,1.5,15,0.1
+1872002319,6566787432,0,Avenue 9 Avril,Voie rapide (près de Tétouan) — 12,1.5,15,0.1
+681935218,3033184559,0,RN16,Voie rapide (près de Fnideq) — 5,0.7,7,0.1

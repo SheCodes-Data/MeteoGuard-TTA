@@ -1,0 +1,9 @@
+{
+  "statut_global": "non valide",
+  "donnees": {
+    "graphe_osm": "non valide",
+    "couche_sig": "non valide",
+    "couche_ml": "non valide"
+  },
+  "note": "Statuts de validation des donnees. 'valide' uniquement apres validation independante documentee."
+}

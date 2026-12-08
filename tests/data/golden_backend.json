@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "graphe": "data/graph.graphml",
+    "source": "osm",
+    "format_scores": "liste [u, v, key, score_arrondi_6] triee par (u, v, key), JSON compact UTF-8"
+  },
+  "noeuds": 17324,
+  "aretes": 44213,
+  "troncons_physiques": 24282,
+  "scores_sha256": "f34981d83f4bcd5ce50bd05a4a46aea43d115c3020aef84e053b9203f5d1cab3",
+  "classement_20": [
+    {
+      "u": 681832106,
+      "v": 681840647,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 681840647,
+      "v": 1079089059,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 6808303051,
+      "v": 6808303057,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 10707559573,
+      "v": 5593464765,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 6878483808,
+      "v": 6857344751,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 6847862293,
+      "v": 1638560748,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 6857389539,
+      "v": 2088555682,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 11123970388,
+      "v": 11123970372,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 11123970372,
+      "v": 9679134396,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 9679134396,
+      "v": 9679113584,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 9679113584,
+      "v": 1583235492,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 1583236346,
+      "v": 1583236575,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 1583236575,
+      "v": 6738730386,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 8162716369,
+      "v": 1579908277,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 1579908277,
+      "v": 13748164337,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 13748164331,
+      "v": 4066794652,
+      "key": 0,
+      "trajets_coupes": 3,
+      "villages_touches": 1,
+      "allongement_total": 0.0,
+      "isole_tous": false
+    },
+    {
+      "u": 1078942295,
+      "v": 1078942034,
+      "key": 0,
+      "trajets_coupes": 0,
+      "villages_touches": 20,
+      "allongement_total": 45.1,
+      "isole_tous": false
+    },
+    {
+      "u": 1078942034,
+      "v": 4001932238,
+      "key": 0,
+      "trajets_coupes": 0,
+      "villages_touches": 20,
+      "allongement_total": 45.1,
+      "isole_tous": false
+    },
+    {
+      "u": 10305012554,
+      "v": 4617078653,
+      "key": 0,
+      "trajets_coupes": 0,
+      "villages_touches": 16,
+      "allongement_total": 14.1,
+      "isole_tous": false
+    },
+    {
+      "u": 4617078653,
+      "v": 4614409257,
+      "key": 0,
+      "trajets_coupes": 0,
+      "villages_touches": 16,
+      "allongement_total": 14.1,
+      "isole_tous": false
+    }
+  ]
+}

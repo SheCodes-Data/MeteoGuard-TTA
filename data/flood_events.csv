@@ -1,0 +1,21 @@
+date,lieu,lat,lon,type,source,source_url,precision
+1970-01,Tétouan (échelle ville),35.566771,-5.361578,inondation,Le Monde 1970 (accès abonné) + OSM,https://www.lemonde.fr/archives/article/1970/01/16/inondations-catastrophiques-au-maroc_2652418_1819218.html,ville
+2026-01-29,Tétouan – aéroport Sania R'mel,35.591621,-5.321727,inondation,Médias24 2026 + OSM,https://medias24.com/2026/01/29/intemperies-dans-le-nord-crues-inondations-et-fermeture-temporaire-de-laeroport-de-tetouan-1619147/,exacte
+2000-12-26,Tétouan – plaine inondable de l'oued Martil,35.573525,-5.330952,inondation,GeoEcoTrop 2014 + Europe_RP100,https://geoecotrop.be/uploads/publications/pub_381_03.pdf,quartier
+2013-08-29,Tétouan – oued Martil,35.570428,-5.348481,inondation,GeoEcoTrop 2014 + oueds_corridor,https://geoecotrop.be/uploads/publications/pub_381_03.pdf,quartier
+1998-12,Plaine de Martil – bassin versant de Martil,35.586857,-5.312071,inondation,IJIAS 2016 + Europe_RP100,https://issr-journals.org/links/papers.php?application=pdf&article=IJIAS-15-280-01&journal=ijias,ville
+2009-12-24,Tétouan – nouvelle gare routière,35.560721,-5.372001,inondation,GeoEcoTrop 2014 + OSM,https://geoecotrop.be/uploads/publications/pub_381_03.pdf,exacte
+2006-01-17,Tétouan – plaine oued Martil,35.574521,-5.318995,inondation,IJIAS 2016 + Europe_RP100,https://issr-journals.org/links/papers.php?application=pdf&article=IJIAS-15-280-01&journal=ijias,quartier
+2006-01-17,Martil – plaine inondable,35.603516,-5.295509,inondation,IJIAS 2016 + Europe_RP100,https://issr-journals.org/links/papers.php?application=pdf&article=IJIAS-15-280-01&journal=ijias,quartier
+2024-03-31,Martil – zones périphériques,35.611732,-5.310794,inondation,Hespress 2024 + OSM,https://fr.hespress.com/360363-inondations-a-tetouan-13-personnes-evacuees-par-la-protection-civile.html,quartier
+2010-03,Martil,35.612642,-5.274031,inondation,Le Matin 2010 + OSM,https://lematin.ma/journal/2010/Tetouan_Une-ville-sous-l-eau/129669/amp,ville
+2022-04-04,Martil – quartiers inondés,35.623389,-5.305469,inondation,Al3omk 2022 + OSM,https://fr.al3omk.com/18493.html,quartier
+2010-03,M'diq,35.682493,-5.319148,inondation,Le Matin 2010 + OSM,https://lematin.ma/journal/2010/Tetouan_Une-ville-sous-l-eau/129669/amp,ville
+2025-12-13,M'diq – quartiers inondés,35.687854,-5.324988,inondation,Bladi.net 2025 + OSM,"https://www.bladi.net/nord-maroc-sous-eaux,118403.html",quartier
+2008-09-28,Fnideq – centre-ville,35.842441,-5.355604,inondation,NHESS 2021 Fig. 1 + OSM,https://nhess.copernicus.org/articles/21/1101/2021/index.html,quartier
+2014-09-27,Fnideq – centre-ville et centre commercial,35.8405,-5.361872,inondation,Le360 2014 + OSM,https://fr.le360.ma/societe/fortes-pluies-et-inondations-a-fnideq-22147/,quartier
+2025-12-13,Fnideq – parkings front de mer,35.844249,-5.35369,inondation,Bladi.net 2025 + OSM,"https://www.bladi.net/nord-maroc-sous-eaux,118403.html",exacte
+2021-03-05,Ksar Sghir – vallée de l'oued Ksar Sghir,35.841864,-5.559125,inondation,Médias24 2021 + OSM,https://medias24.com/2021/03/06/inondations-a-ksar-sghir-apres-des-pluies-torrentielles-images/,quartier
+2016-02-20,Tétouan (échelle ville),35.568307,-5.397907,inondation,Aujourd'hui.ma 2016 + OSM,https://aujourdhui.ma/societe/un-mort-et-beaucoup-de-degats-a-tetouan-les-pluies-font-leurs-premieres-victimes,ville
+2020-03,Tétouan (échelle ville),35.576441,-5.361549,inondation,Le Reporter Express 2020 + OSM,https://lereporterexpress.ma/2020/03/24/tetouan-chafchaouen-jebha-inondations-spectaculaires/,ville
+2021-03-01,Tétouan (échelle ville),35.580187,-5.335013,inondation,Médias24 2021 + OSM,https://medias24.com/2021/03/01/pluies-torrentielles-a-tetouan-degats-materiels-importants-videos/,ville
