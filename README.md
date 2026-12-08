@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MeteoGuard TTA — guide backend
 
 Plateforme en français qui mesure ce qu'une inondation coupe sur l'axe
@@ -182,3 +183,7 @@ pytest tests_pages -q     exécution des pages dans un vrai runtime Streamlit
 
 Les tests ne créent ni ne modifient les données réelles. Les fixtures Pack 3
 sont dans `tests/data/`.
+=======
+# MeteoGuard-TTA
+Plateforme d'intelligence territoriale : susceptibilité aux inondations, impact sur le réseau routier et signalements citoyens sur l'axe Tanger Med – Tétouan.
+>>>>>>> 187d94439b17556a55b9d6975cc98bc9dff907d3
