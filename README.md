@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MeteoGuard TTA — guide backend
 
 Plateforme en français qui mesure ce qu'une inondation coupe sur l'axe
